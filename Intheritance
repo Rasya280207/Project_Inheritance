@@ -1,0 +1,51 @@
+class Elektronik:
+    def __init__(self, nama, merek):
+        self.nama = nama
+        self.merek = merek
+
+    def jenis_elektronik(self):
+        print(f"{self.nama} adalah perangkat elektronik")
+
+    def info(self):
+        print(f"Nama: {self.nama}, Merek: {self.merek}")
+
+
+class Laptop(Elektronik):
+    def fungsi(self):
+        print(f"{self.nama} digunakan untuk bekerja")
+
+
+class Handphone(Elektronik):
+    def fungsi(self):
+        print(f"{self.nama} digunakan untuk komunikasi")
+
+
+class Televisi(Elektronik):
+    def fungsi(self):
+        print(f"{self.nama} digunakan untuk menonton")
+
+
+class Kamera(Elektronik):
+    def fungsi(self):
+        print(f"{self.nama} digunakan untuk mengambil foto")
+
+
+# Membuat objek
+laptop = Laptop("Laptop", "Asus")
+hp = Handphone("Handphone", "Samsung")
+tv = Televisi("Televisi", "LG")
+kamera = Kamera("Kamera", "Canon")
+
+
+# Memanggil method
+laptop.jenis_elektronik()
+laptop.fungsi()
+
+hp.jenis_elektronik()
+hp.fungsi()
+
+tv.jenis_elektronik()
+tv.fungsi()
+
+kamera.jenis_elektronik()
+kamera.fungsi()
